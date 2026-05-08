@@ -3,6 +3,11 @@
     "rootDir": "./ui/src",
     "outDir": "dist",
     "sourceMap": true,
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "types": [
       "vite/client"
     ],
