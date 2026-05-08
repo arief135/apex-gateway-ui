@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": "./ui/src",
+    "outDir": "dist",
+    "sourceMap": true,
+    "types": [
+      "vite/client"
+    ],
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "ui/src"
+  ],
+}
