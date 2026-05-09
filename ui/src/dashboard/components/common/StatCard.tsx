@@ -6,12 +6,12 @@ interface StatCardProps {
   color?: string;
 }
 
-export function StatCard({ label, value, unit, delta, color = "#00e5a0" }: StatCardProps) {
+export function StatCard({ label, value, unit, delta, color = "#059669" }: StatCardProps) {
   return (
     <div
       style={{
-        background: "#0d1117",
-        border: "1px solid #1e2630",
+        background: "#ffffff",
+        border: "1px solid #e2e8f0",
         borderRadius: 8,
         padding: "18px 20px",
         minWidth: 140,
@@ -20,7 +20,7 @@ export function StatCard({ label, value, unit, delta, color = "#00e5a0" }: StatC
       <div
         style={{
           fontSize: 11,
-          color: "#5a6e82",
+          color: "#64748b",
           fontFamily: "IBM Plex Mono",
           letterSpacing: "0.08em",
           textTransform: "uppercase",
@@ -31,13 +31,13 @@ export function StatCard({ label, value, unit, delta, color = "#00e5a0" }: StatC
       </div>
       <div style={{ fontSize: 28, fontWeight: 600, color, fontFamily: "IBM Plex Mono", lineHeight: 1 }}>
         {value}
-        {unit ? <span style={{ fontSize: 13, color: "#5a6e82", marginLeft: 4 }}>{unit}</span> : null}
+        {unit ? <span style={{ fontSize: 13, color: "#64748b", marginLeft: 4 }}>{unit}</span> : null}
       </div>
       {delta !== undefined ? (
         <div
           style={{
             fontSize: 11,
-            color: delta >= 0 ? "#00e5a0" : "#f87171",
+            color: delta >= 0 ? "#059669" : "#dc2626",
             marginTop: 6,
             fontFamily: "IBM Plex Mono",
           }}

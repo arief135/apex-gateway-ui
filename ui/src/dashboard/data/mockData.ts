@@ -122,7 +122,7 @@ export const TECH_COMPARISON: TechComparisonItem[] = [
 export const STACK_LAYERS: StackLayer[] = [
   {
     layer: "Gateway Core",
-    color: "#00e5a0",
+    color: "#059669",
     items: [
       { name: "Java 21 + Spring Boot 3", role: "Proxy engine", reason: "Project Loom virtual threads enable high concurrency on blocking I/O. Spring WebFlux (Reactor/Netty) for non-blocking pipelines. Replaces Go's goroutine model." },
       { name: "Netty", role: "Network I/O layer", reason: "NIO-based async transport underneath Spring WebFlux. Handles raw socket management, TLS termination, and backpressure." },
@@ -132,7 +132,7 @@ export const STACK_LAYERS: StackLayer[] = [
   },
   {
     layer: "Protocol Adapters",
-    color: "#60a5fa",
+    color: "#3b82f6",
     items: [
       { name: "Spring WebFlux", role: "HTTP/HTTPS proxy", reason: "Reactive HTTP client (WebClient) for non-blocking upstream forwarding. TLS via Netty SSL context." },
       { name: "Jakarta WebSocket", role: "WS proxy", reason: "javax.websocket / Tyrus for full-duplex streaming. Integrated with Netty for high-throughput WS connections." },
@@ -142,7 +142,7 @@ export const STACK_LAYERS: StackLayer[] = [
   },
   {
     layer: "Storage Layer",
-    color: "#a78bfa",
+    color: "#7c3aed",
     items: [
       { name: "PostgreSQL", role: "Source of truth", reason: "Unchanged. Spring Data JPA + HikariCP connection pool. Flyway for schema migrations." },
       { name: "Redis", role: "Hot cache + rate limiting", reason: "Lettuce async Redis client (replaces go-redis). Reactive integration with Spring WebFlux." },
@@ -152,7 +152,7 @@ export const STACK_LAYERS: StackLayer[] = [
   },
   {
     layer: "Frontend Dashboard",
-    color: "#f5a623",
+    color: "#d97706",
     items: [
       { name: "React + TypeScript", role: "UI framework", reason: "Unchanged." },
       { name: "TailwindCSS", role: "Styling", reason: "Unchanged." },
@@ -162,7 +162,7 @@ export const STACK_LAYERS: StackLayer[] = [
   },
   {
     layer: "Infrastructure",
-    color: "#f472b6",
+    color: "#db2777",
     items: [
       { name: "Kubernetes + JVM tuning", role: "Orchestration", reason: "Pod resource limits set to 512MB-1GB heap. ZGC enabled (-XX:+UseZGC). HPA on CPU + custom RPS metric." },
       { name: "Envoy / NGINX", role: "L7 load balancer", reason: "Unchanged." },

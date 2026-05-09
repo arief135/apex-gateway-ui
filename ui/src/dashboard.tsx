@@ -117,7 +117,7 @@ export default function ApiGatewayDashboard() {
   };
 
   return (
-    <div style={{ display: "flex", height: "100vh", background: "#060d14", color: "#e2e8f0", fontFamily: "IBM Plex Sans", overflow: "hidden" }}>
+    <div style={{ display: "flex", height: "100vh", background: "#f8fafc", color: "#0f172a", fontFamily: "IBM Plex Sans", overflow: "hidden" }}>
       <Sidebar tab={tab} activeRoutes={activeRoutes.length} onTabChange={setTab} />
 
       <div style={{ flex: 1, overflow: "auto", display: "flex", flexDirection: "column" }}>
@@ -152,8 +152,8 @@ export default function ApiGatewayDashboard() {
       <style>{`
         @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
         ::-webkit-scrollbar { width: 4px; height: 4px; }
-        ::-webkit-scrollbar-track { background: #060d14; }
-        ::-webkit-scrollbar-thumb { background: #1e2630; border-radius: 2px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 2px; }
         * { box-sizing: border-box; }
       `}</style>
     </div>
